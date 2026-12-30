@@ -4,7 +4,7 @@ Proyecto propio de práctica: un panel que muestra de qué canal y en qué meses
 
 > Los datos son inventados. No corresponden a clientes ni a reservas reales.
 
-![Panel](img/dashboard.png)
+![Panel](dashboard.png)
 
 ## Qué responde
 
@@ -23,7 +23,7 @@ Proyecto propio de práctica: un panel que muestra de qué canal y en qué meses
 2. **Transformar:** Power Query. La fecha de entrada llegaba como número y la convertí a tipo fecha.
 3. **Cargar y modelar:** modelo en estrella, con `reservas` como tabla de hechos y `alojamientos`, `clientes` y `canales` como dimensiones.
 
-![Modelo en estrella](img/modelo.png)
+![Modelo en estrella](model_view.png)
 
 Medida DAX:
 
